@@ -1,0 +1,29 @@
+- vite.config.js : this file allows you to customize the build process such as adding plugins, configuring server settings, ...,etc.
+- README.md : contains the info about the project like how to run it, what it does, and other documentation.
+- package.json : contains the metadata of the project such as name, scripts, and dependencies needed to run it. The dev script starts the development server while the build script creates the production build. 
+  You can do it by open ur terminal -> type in 'npm run' and + the name of the command u want to run (usually it's 'dev' as u can check in this package.json file), 
+  so to sum up run 'npm run dev'. Also, run 'npm i' to install necessary package and dependencies to run ur project.
+- package-lock.json : is automatically generated when u ran npm install.
+  it locks down the versions of the dependencies installed in ur project ensuring that every project installation whether on ur machine or when ur colleague or boss is running ur application will install exactly the same dependencies making sure ur app runs perfectly. 
+  DONT DELETE IT.
+- index.html : main html file within which ur app is loaded as it has basic structure including the root div which react will infuse with ur entire application.
+  vite uses this as the entry point and there's also a script that points to a main jsx file which initializes ur application.
+- eslint.config.js : used to define the rules and settings for ESLint (a popular linting tool which helps u to identify and fix problems in ur code.).
+- .gitignore : tells git which files or folders to ignore when commiting ur code. 
+  Most imp thing to ignore are 'node modules'. U dont ever want to push it to github.
+- ***Most important file is .env : MUST be kept safe.
+
+- public folder : contains static assets such as images, icons, and other files that dont need to go through vite's bundled files 
+- src folder : this is where ur react components and javaScript logic go. 
+  Tailwind CSS will also be applied here.
+- assets folder : (subfolder of src) : contains media assets like images, icons, and can also be imported into ur react components or used within jsx by importing them and using them as the source within the image component.
+
+- App.css : the styling file specifically for the App.jsx. u can create a many css files as u want and import them into different components. but just make sure ur css files are tidy and separated.
+- App.jsx : is where the main UI of ur app is defined. whatever u write here will appear on ur website.
+- main.jsx : is the entry point of ur react app where react is rendered into the Dom. 
+- index.css : where u can define the global styles of ur application.
+
+====================================================================
+
+- props : stands for properties : a way to pass data from one component to another. usually from a parent component to child component
+- State : is like a react component's brain. It holds info abt components that can change overtime
